@@ -19,7 +19,7 @@ const char* SECRET_YT_KEY = "YOUR_GOOGLE_API_KEY_HERE";
 const char* SECRET_TIKTOK_USER = "fixitdaz"; 
 
 // Weather Location (Decimal Coordinates)
-const char* SECRET_LAT = "52.0791"; 
-const char* SECRET_LON = "-2.0656";
+const char* SECRET_LAT = "51.0000"; 
+const char* SECRET_LON = "-3.0000";
 
 #endif
